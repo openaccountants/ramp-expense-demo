@@ -2,7 +2,7 @@
 
 Demonstrates expense deductibility and VAT recoverability checks on Ramp-shaped transactions using OpenAccountants sample rules, with an optional live MCP connection.
 
-Default runs use bundled sample responses. Their rates, verdicts and reviewer labels are illustrative fixtures, not evidence that an accountant reviewed the demo or a live skill. For live use, check the fetched skill's review status, reviewer, version and review date against the [review method](https://www.openaccountants.com/review-method). A jurisdiction lead's name alone does not establish review. Have a qualified professional review outputs before filing or acting on them.
+Default runs use bundled sample responses. Their rates and verdicts are illustrative fixtures, and mock runs label outputs as a bundled sample fixture rather than live accountant sign-off. For live use, check the fetched skill's review status, reviewer, version and review date against the [review method](https://www.openaccountants.com/review-method). A jurisdiction lead's name alone does not establish review. Have a qualified professional review outputs before filing or acting on them.
 
 ```
 Ramp transaction
@@ -75,4 +75,4 @@ python pipeline.py
 ## Honest notes
 
 - `deductibility_check.py` is a **deliberate simplification**; a keyword classifier + a handful of categories per jurisdiction, enough to make the demo land. In production the OA *skill* carries the full rule set and an AI agent reasons over it; professional review must be established for the specific skill version and your facts.
-- Reviewer names in bundled responses are fixture labels. In live mode, inspect the actual `get_skill` response and its review record; a lead's name is not proof of review.
+- Bundled sample responses carry no accountant sign-off. In live mode, inspect the actual `get_skill` response and its approval metadata; a lead's name is not proof of review.
